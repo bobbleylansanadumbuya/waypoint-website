@@ -336,13 +336,14 @@ ppg = f'''<section class="hero pp" aria-labelledby="pp-title"><div class="w"><di
 <p class="tagline">Helping parents find direction and move forward.</p>
 <p class="lede">Parenting doesn&rsquo;t come with a map. Children grow. Circumstances change. New questions emerge. And sometimes the parenting that worked yesterday is not quite what is needed today.</p>
 <div class="acts"><a class="pill pp" href="contact.html?topic=parent-coaching">Book a ParentPoint conversation</a><a class="tl" href="#pp-how">How coaching works</a></div></div>
-<div class="hero-media" style="width:min(100%,460px)"><div class="quote-card">{RING_THIN}<p class="q">Because as children grow, parents grow too.</p><span>ParentPoint coaching, learning and resources for every stage, from the early years to emerging adults.</span></div></div>
+<div class="hero-media" style="width:min(100%,460px)"><div class="quote-card">{RING_THIN}<p class="q"><span class="hl">Parenting</span> is the highest form of leadership.</p><span>Parenting doesn&rsquo;t just influence individuals, it builds character, values, and emotional foundations that shape society itself.</span><span class="kicker">Leadership drives performance, but parenting builds humanity.</span><span class="by">Dr. Ann</span></div></div>
 </div></section>
 
 <section class="sec" id="about" aria-labelledby="ab-title"><div class="w"><div class="split">
 <div class="rv"><p class="eyebrow">About ParentPoint</p><h2 class="h2" id="ab-title">A space to pause, reflect, learn and reconnect with what matters most.</h2>
 <p class="lede" style="margin-top:20px">Through coaching, practical learning, research, articles, videos and conversations, ParentPoint helps parents navigate the changing journey of raising children with greater confidence, intention and connection.</p>
-<p class="soft">We don&rsquo;t believe there is one formula for good parenting. We believe parents benefit from opportunities to understand what is happening, consider what their child may need, reflect on their own responses, learn from research and experience, and make thoughtful choices about how they want to move forward.</p></div>
+<p class="soft">We don&rsquo;t believe there is one formula for good parenting. We believe parents benefit from opportunities to understand what is happening, consider what their child may need, reflect on their own responses, learn from research and experience, and make thoughtful choices about how they want to move forward.</p>
+<p style="font:400 24px/1.35 var(--serif);margin-top:20px">Because as children grow, parents grow too.</p></div>
 <div class="rv">{video_ph('What is ParentPoint? Dr. Ann explains, in about 90 seconds, who ParentPoint is for and what a first conversation looks like.')}</div>
 </div></div></section>
 
@@ -366,6 +367,7 @@ ppg = f'''<section class="hero pp" aria-labelledby="pp-title"><div class="w"><di
 <section class="sec bg-white" id="pp-how" aria-labelledby="how-title"><div class="w">
 <div class="sec-head rv"><p class="eyebrow">As children grow</p><h2 class="h2" id="how-title">As children grow, parenting has to grow too.</h2><p class="lede">The kind of parenting a young child needs is different from what an adolescent needs. And parenting an emerging adult asks something different again. ParentPoint helps parents recognise when their role needs to evolve, while remaining firmly present as a parent.</p></div>
 {CAR}
+<figure class="pull pp rv"><blockquote>Every bedtime story, every boundary, every hug: they are all acts of leadership in disguise.</blockquote><figcaption>Dr. Ann</figcaption></figure>
 <h3 class="h2" style="font-size:clamp(28px,2.8vw,36px);margin:clamp(64px,8vw,96px) 0 32px">How coaching works</h3>
 <ol class="steps five rv">{''.join(f'<li><h3>{t}</h3><p>{d}</p></li>' for t, d in STEPS_P)}</ol>
 </div></section>
@@ -375,16 +377,6 @@ ppg = f'''<section class="hero pp" aria-labelledby="pp-title"><div class="w"><di
 <div class="rv"><h3 class="h3">Who is coaching for?</h3><p class="soft" style="margin-top:12px">ParentPoint Coaching is for parents who are willing to reflect, not parents who are expected to have all the answers. It may be appropriate for parents and caregivers at different stages of the parenting journey, from navigating the early years to parenting adolescents, emerging adults and adult children.</p>
 <div class="notice" style="margin-top:28px"><h3>Coaching, counselling and therapy are different</h3><p>ParentPoint Coaching is designed to support reflection, learning, decision-making and forward movement around parenting. It is not psychotherapy, family therapy, mental-health treatment, crisis intervention or a substitute for appropriate medical, psychological, safeguarding or legal support.</p><p style="margin:0">Where needs arise that fall outside the scope of coaching, parents may be encouraged to seek support from an appropriately qualified professional.</p></div></div>
 </div></div></section>
-
-<section class="sec" id="pp-words" aria-labelledby="words-title"><div class="w">
-<div class="sec-head rv"><p class="eyebrow">In Dr. Ann&rsquo;s words</p><h2 class="h2" id="words-title">Parenting is leadership</h2></div>
-<div class="words">
-<figure class="word-main rv"><blockquote><p class="big"><span>Parenting</span> is the highest form of leadership.</p><p>Parenting doesn&rsquo;t just influence individuals, it builds character, values, and emotional foundations that shape society itself.</p><p class="end">Leadership drives performance, but parenting builds humanity.</p></blockquote><figcaption>Dr. Ann</figcaption></figure>
-<div class="word-list">
-<figure class="word rv"><blockquote>Parenting, when done well, demands a high level of executive function, and it is one of the greatest training grounds for leadership.</blockquote><figcaption>Dr. Ann</figcaption></figure>
-<figure class="word rv"><blockquote>Every bedtime story, every boundary, every hug: they are all acts of leadership in disguise.</blockquote><figcaption>Dr. Ann</figcaption></figure>
-<figure class="word rv"><blockquote>To parent well is to plant seeds in soil you may never see fully bloom, but the harvest changes the world.</blockquote><figcaption>Dr. Ann</figcaption></figure>
-</div></div></div></section>
 
 <section class="sec bg-pp" id="pp-coach" aria-labelledby="yc-title"><div class="w"><div class="split w57">
 <figure class="fig rv" style="max-width:420px"><div class="arch"><img src="ann-marie-smith.webp" width="640" height="800" loading="lazy" alt="{PORTRAIT_ALT}"></div></figure>
@@ -419,7 +411,7 @@ ppg = f'''<section class="hero pp" aria-labelledby="pp-title"><div class="w"><di
 <p class="soft">Our approach is collaborative. We begin by understanding the parents, context and need, then design an appropriate response. This may include:</p>
 <ul class="ticks pp"><li>Parent conversations and workshops</li><li>PTA and school-based parent engagement</li><li>Speaking engagements</li><li>Practical parenting resources and conversation guides</li><li>Research-informed programmes and learning experiences</li></ul>
 <div class="acts"><a class="pill pp" href="contact.html?topic=parentpoint-organisations">Bring ParentPoint to your organisation</a></div></div>
-<div class="rv">{photo_ph('Dr. Ann leading a parent workshop or PTA session: parents seated, engaged, ideally in a school hall or community space.', '4/5')}</div>
+<div class="rv">{photo_ph('Dr. Ann leading a parent workshop or PTA session: parents seated, engaged, ideally in a school hall or community space.', '4/3')}<figure class="pull pp" style="margin-top:28px"><blockquote>To parent well is to plant seeds in soil you may never see fully bloom, but the harvest changes the world.</blockquote><figcaption>Dr. Ann</figcaption></figure></div>
 </div></div></section>
 
 {cta(h='Every parent deserves space to think.', p='Whether you&rsquo;re facing a particular challenge or simply want to parent more intentionally, a first conversation is a good place to start.', a1=('Book a ParentPoint conversation', 'contact.html?topic=parent-coaching'), a2=('Bring ParentPoint to your organisation', 'contact.html?topic=parentpoint-organisations')).replace('class="pill lt"', 'class="pill pp"').replace('class="pill pp" href="contact.html?topic=parentpoint', 'class="pill ol" href="contact.html?topic=parentpoint')}'''
