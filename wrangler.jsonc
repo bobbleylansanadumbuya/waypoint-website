@@ -1,0 +1,12 @@
+{
+  // WAYPOINT website on Cloudflare Workers: https://waypointwebsite.teckit.workers.dev/
+  // build/build.py writes dist/ and worker.js; publish.sh builds and deploys.
+  "name": "waypointwebsite",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "rules": [
+    { "type": "Data", "globs": ["**/*.webp"], "fallthrough": true },
+    { "type": "Text", "globs": ["**/*.html", "**/*.css", "**/*.txt", "**/dist/*.js"], "fallthrough": true }
+  ]
+}
