@@ -367,3 +367,13 @@ p{margin:0 0 1em}
 .prose .big{font-size:clamp(22px,2vw,27px)}
 @media (max-width:900px){.founder .frame{min-height:0;aspect-ratio:4/5}}
 @media (max-width:600px){.ph{aspect-ratio:auto!important;min-height:260px}}
+
+/* Hero side panel: dark green behind the photo */
+.hero:before{background:var(--ink)}
+.hero-media .arch,.hero-media .frame{position:relative;z-index:1}
+.hero-media:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1.5px solid rgba(226,203,159,.45);pointer-events:none}
+.hero-media:has(.arch):before{border-radius:240px 240px 24px 24px}
+.hero-media:has(.frame):before{border-radius:28px}
+.hero-media:has(.quote-card):before{display:none}
+.hero .arch,.hero .frame{box-shadow:0 40px 70px -30px rgba(0,0,0,.55)}
+.hero .badge{z-index:2}

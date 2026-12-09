@@ -98,3 +98,5 @@ body{background:var(--paper)}
   .wp-top{padding:9px 9px;font-size:14.5px}
   .wp-cta{margin-left:4px;padding:10px 16px}
 }
+.page-hero::before,.article-hero::before{background:var(--ink)!important}
+.article-hero::before{width:20%!important}
