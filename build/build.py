@@ -368,8 +368,10 @@ ppg = f'''<section class="hero pp" aria-labelledby="pp-title"><div class="w"><di
 <div class="sec-head rv"><p class="eyebrow">As children grow</p><h2 class="h2" id="how-title">As children grow, parenting has to grow too.</h2><p class="lede">The kind of parenting a young child needs is different from what an adolescent needs. And parenting an emerging adult asks something different again. ParentPoint helps parents recognise when their role needs to evolve, while remaining firmly present as a parent.</p></div>
 {CAR}
 <figure class="pull pp rv"><blockquote>Every bedtime story, every boundary, every hug: they are all acts of leadership in disguise.</blockquote><figcaption>Dr. Ann</figcaption></figure>
-<h3 class="h2" style="font-size:clamp(28px,2.8vw,36px);margin:clamp(64px,8vw,96px) 0 32px">How coaching works</h3>
-<ol class="steps five rv">{''.join(f'<li><h3>{t}</h3><p>{d}</p></li>' for t, d in STEPS_P)}</ol>
+<div class="process rv" aria-labelledby="process-title">
+<div class="process-intro"><p class="eyebrow">The coaching process</p><h3 class="h2" id="process-title">How coaching works</h3><p>Five steps, taken at your pace. Every coaching relationship begins with a conversation, and the last step leads back into the next.</p><a class="pill pp" href="contact.html?topic=parent-coaching">Book a ParentPoint conversation</a></div>
+<ol class="flow">{''.join(f'<li><span class="n" aria-hidden="true">{i:02d}</span><div><h4>{t}</h4><p>{d}</p></div></li>' for i, (t, d) in enumerate(STEPS_P, 1))}</ol>
+</div>
 </div></section>
 
 <section class="sec" id="pp-outcomes" aria-labelledby="leave-title"><div class="w"><div class="split top">
