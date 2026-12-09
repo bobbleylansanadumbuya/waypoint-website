@@ -148,6 +148,7 @@ home = f'''<section class="hero home" aria-labelledby="hero-title"><div class="w
 <div class="sec-head c rv"><p class="eyebrow">Two practices</p><h2 class="h2" id="phil-title">One philosophy. Different journeys.</h2><p class="lede">Leadership and parenting are different journeys, but both call for reflection, sound judgement, adaptability and the courage to move forward.</p></div>
 <div class="duo"><div class="ld rv"><span class="kind">WAYPOINT</span><h3>Leadership &amp; Organisational Practice</h3><p class="t">Lead with clarity. Navigate complexity. Create meaningful impact.</p><p>We work with leaders, teams and organisations to strengthen leadership, navigate change, build capability and translate insight into meaningful action.</p><p>Our work includes executive coaching, leadership development, organisational consulting, peer learning and immersive experiences.</p><a class="pill" href="leadership.html">Explore leadership</a></div>
 <div class="ppc rv"><span class="kind">A WAYPOINT practice</span><h3>ParentPoint</h3><p class="t">Helping parents find direction and move forward.</p><p>Parenting is one of life&rsquo;s most consequential responsibilities. As children grow and circumstances change, parents must continually learn, adapt and reconsider what is needed.</p><p>ParentPoint brings together coaching, practical learning, research and resources to help parents navigate the parenting journey with greater confidence, intention and connection.</p><a class="pill pp" href="parentpoint.html">Explore ParentPoint</a></div></div>
+<figure class="bridge rv"><blockquote>&ldquo;Parenting, when done well, demands a high level of executive function, and it is one of the greatest training grounds for leadership.&rdquo;</blockquote><figcaption>Dr. Ann</figcaption></figure>
 </div></section>
 
 <section class="sec bg-white" aria-labelledby="ways-title"><div class="w">
@@ -374,6 +375,16 @@ ppg = f'''<section class="hero pp" aria-labelledby="pp-title"><div class="w"><di
 <div class="rv"><h3 class="h3">Who is coaching for?</h3><p class="soft" style="margin-top:12px">ParentPoint Coaching is for parents who are willing to reflect, not parents who are expected to have all the answers. It may be appropriate for parents and caregivers at different stages of the parenting journey, from navigating the early years to parenting adolescents, emerging adults and adult children.</p>
 <div class="notice" style="margin-top:28px"><h3>Coaching, counselling and therapy are different</h3><p>ParentPoint Coaching is designed to support reflection, learning, decision-making and forward movement around parenting. It is not psychotherapy, family therapy, mental-health treatment, crisis intervention or a substitute for appropriate medical, psychological, safeguarding or legal support.</p><p style="margin:0">Where needs arise that fall outside the scope of coaching, parents may be encouraged to seek support from an appropriately qualified professional.</p></div></div>
 </div></div></section>
+
+<section class="sec" id="pp-words" aria-labelledby="words-title"><div class="w">
+<div class="sec-head rv"><p class="eyebrow">In Dr. Ann&rsquo;s words</p><h2 class="h2" id="words-title">Parenting is leadership</h2></div>
+<div class="words">
+<figure class="word-main rv"><blockquote><p class="big"><span>Parenting</span> is the highest form of leadership.</p><p>Parenting doesn&rsquo;t just influence individuals, it builds character, values, and emotional foundations that shape society itself.</p><p class="end">Leadership drives performance, but parenting builds humanity.</p></blockquote><figcaption>Dr. Ann</figcaption></figure>
+<div class="word-list">
+<figure class="word rv"><blockquote>Parenting, when done well, demands a high level of executive function, and it is one of the greatest training grounds for leadership.</blockquote><figcaption>Dr. Ann</figcaption></figure>
+<figure class="word rv"><blockquote>Every bedtime story, every boundary, every hug: they are all acts of leadership in disguise.</blockquote><figcaption>Dr. Ann</figcaption></figure>
+<figure class="word rv"><blockquote>To parent well is to plant seeds in soil you may never see fully bloom, but the harvest changes the world.</blockquote><figcaption>Dr. Ann</figcaption></figure>
+</div></div></div></section>
 
 <section class="sec bg-pp" id="pp-coach" aria-labelledby="yc-title"><div class="w"><div class="split w57">
 <figure class="fig rv" style="max-width:420px"><div class="arch"><img src="ann-marie-smith.webp" width="640" height="800" loading="lazy" alt="{PORTRAIT_ALT}"></div></figure>
