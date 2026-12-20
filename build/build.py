@@ -63,7 +63,7 @@ def header(active):
 </nav></div>'''
 
 FOOT_COLS = [
-    ('About WAYPOINT', '', [('Our Story &amp; Philosophy', 'about.html#story'), ('Meet the Founder', 'meet.html'), ('Our Approach', 'about.html#approach')]),
+    ('About WAYPOINT', '', [('Our Story &amp; Philosophy', 'about.html#story'), ('Meet Dr. Ann', 'meet.html'), ('Our Approach', 'about.html#approach')]),
     ('Leadership &amp; Organisational Practice', '', [('Executive Coaching', 'leadership.html#compass'), ('Leadership Development', 'leadership.html#development'), ('Organisational Consulting', 'leadership.html#consulting'), ('RESET &amp; Peer Learning', 'leadership.html#circle'), ('Speaking', 'leadership.html#viewpoint')]),
     ('ParentPoint', 'pp-col', [('About ParentPoint', 'parentpoint.html#about'), ('Parent Coaching', 'parentpoint.html#pp-coaching'), ('Learning &amp; Resources', 'parentpoint.html#pp-articles'), ('For Parenting Organisations &amp; Parent Teachers&rsquo; Associations', 'parentpoint.html#pp-work')]),
     ('Explore &amp; Connect', '', [('The Journal', 'journal.html'), ('Articles &amp; Research', 'journal.html#library'), ('Testimonials', 'leadership.html#testimonials'), ('Contact Us', 'contact.html'), ('Stay Oriented', './#stay-oriented')]),
