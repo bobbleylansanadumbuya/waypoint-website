@@ -607,6 +607,13 @@ for f, active in REUSED.items():
         if bad in h: print('LEFT', f, bad, [h[m.start()-80:m.start()+60] for m in re.finditer(re.escape(bad), h)][:3])
     open(OUT + f, 'w', encoding='utf-8').write(h)
 
+# ---- every "Book a ..." button goes straight to the Cal.com booking section on the contact page ----
+for f in os.listdir(OUT):
+    if not f.endswith('.html'): continue
+    h = rd(OUT + f)
+    h2 = re.sub(r'(<a [^>]*href="contact\.html(?:\?[^"#]*)?)("[^>]*>\s*Book a )', r'\1#book\2', h)
+    if h2 != h: open(OUT + f, 'w', encoding='utf-8').write(h2)
+
 for img in ['ann-marie-smith.webp', 'ann-marie-smith-white.webp', 'waypoint-ribbon.webp', 'waypoint-valley-1600.webp', 'waypoint-valley-900.webp', 'ann-speaking.webp', 'ann-preparing.webp', 'ann-facilitating.webp', 'ann-strategy-workshop.webp', 'ann-group-session.webp', 'parenting-as-public-infrastructure.pdf', 'when-might-coaching-help.pdf']:
     shutil.copy(SRC + img, OUT + img)
 print('built', sorted(os.listdir(OUT)))

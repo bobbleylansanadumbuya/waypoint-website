@@ -441,3 +441,4 @@ p{margin:0 0 1em}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media (max-width:900px){.book{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:520px){.slot{flex-direction:column;gap:16px}.slot .mins{width:68px;height:68px}.slot .mins b{font-size:28px}}
+#book{scroll-margin-top:72px}
