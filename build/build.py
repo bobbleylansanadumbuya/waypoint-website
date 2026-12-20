@@ -101,6 +101,7 @@ def cta(h='The next step doesn&rsquo;t have to be a big one.', p='Whether you&rs
     return f'''<section class="sec" aria-labelledby="cta-title"><div class="w"><div class="panel deep rv"><div class="split w75"><div><p class="eyebrow">Let&rsquo;s begin a conversation</p><h2 class="h2" id="cta-title">{h}</h2><p style="margin-top:18px;max-width:52ch">{p}</p></div>
 <div class="acts" style="margin-top:0"><a class="pill lt" href="{a1[1]}">{a1[0]}</a><a class="pill pp" href="{a2[1]}">{a2[0]}</a></div></div></div></div></section>'''
 
+HERO_ALT = 'Dr. Ann Marie Smith, smiling with arms folded, wearing glasses and an ivory cowl-neck blouse.'
 PORTRAIT_ALT = 'Dr. Ann Marie Smith, smiling, wearing glasses, a deep green jacket and a patterned scarf.'
 
 # ================================================================ HOME
@@ -130,7 +131,7 @@ home = f'''<section class="hero home" aria-labelledby="hero-title"><div class="w
 <p class="lede">When leadership becomes crowded by demands, complexity and constant movement, WAYPOINT creates space to see clearly what matters and move forward deliberately.</p>
 <div class="acts"><a class="pill" href="leadership.html">For leaders</a><a class="pill pp" href="parentpoint.html">For parents</a><a class="tl" href="meet.html">Meet Dr. Ann</a></div>
 <ul class="chips" aria-label="What we offer"><li>Executive coaching</li><li>Leadership development</li><li>Organisational consulting</li><li>Parent coaching</li></ul></div>
-<figure class="hero-media" style="margin:0"><div class="arch"><img src="ann-marie-smith.webp" width="640" height="800" alt="{PORTRAIT_ALT}" fetchpriority="high"></div>
+<figure class="hero-media" style="margin:0"><div class="arch"><img src="ann-marie-smith-white.webp" width="800" height="1000" alt="{HERO_ALT}" fetchpriority="high"></div>
 <figcaption class="badge">{RING}<span><b>Dr. Ann Marie Smith</b>Founder and Principal</span></figcaption></figure>
 </div></section>
 
@@ -427,7 +428,7 @@ meet = f'''<section class="hero" aria-labelledby="meet-title"><div class="w"><di
 <p class="lede">Ann Marie believes that some of our most consequential work begins when we create enough space to ask better questions.</p>
 <div class="acts"><a class="pill" href="contact.html">Start a conversation</a><a class="pill o" href="contact.html?topic=speaking">Speaking enquiries</a></div>
 <ul class="chips" aria-label="Roles"><li>Executive coach</li><li>Leadership development specialist</li><li>Facilitator</li><li>Parent coach</li><li>Researcher</li></ul></div>
-<figure class="hero-media" style="margin:0"><div class="arch"><img src="ann-marie-smith.webp" width="640" height="800" alt="{PORTRAIT_ALT}" fetchpriority="high"></div></figure>
+<figure class="hero-media" style="margin:0"><div class="arch"><img src="ann-marie-smith-white.webp" width="800" height="1000" alt="{HERO_ALT}" fetchpriority="high"></div></figure>
 </div></section>
 
 <section class="sec" id="bio" aria-labelledby="bio-title"><div class="w"><div class="split top w75">
@@ -579,7 +580,7 @@ for f, active in REUSED.items():
         if bad in h: print('LEFT', f, bad, [h[m.start()-80:m.start()+60] for m in re.finditer(re.escape(bad), h)][:3])
     open(OUT + f, 'w', encoding='utf-8').write(h)
 
-for img in ['ann-marie-smith.webp', 'waypoint-ribbon.webp', 'waypoint-valley-1600.webp', 'waypoint-valley-900.webp', 'ann-speaking.webp', 'ann-preparing.webp', 'ann-facilitating.webp']:
+for img in ['ann-marie-smith.webp', 'ann-marie-smith-white.webp', 'waypoint-ribbon.webp', 'waypoint-valley-1600.webp', 'waypoint-valley-900.webp', 'ann-speaking.webp', 'ann-preparing.webp', 'ann-facilitating.webp']:
     shutil.copy(SRC + img, OUT + img)
 print('built', sorted(os.listdir(OUT)))
 
