@@ -36,7 +36,7 @@ def strip_tags(s): return re.sub(r'<[^>]+>', '', s).replace('"', '')
 # ---- shared chrome ---------------------------------------------------------------
 NAV = [
     ('home', 'Home', './', None),
-    ('about', 'About WAYPOINT', 'about.html', [('Our Story &amp; Philosophy', 'about.html#story'), ('What We Do', 'about.html#what'), ('Our Approach', 'about.html#approach'), ('Meet the Founder', 'meet.html')]),
+    ('about', 'About WAYPOINT', 'about.html', [('Our Story &amp; Philosophy', 'about.html#story'), ('What We Do', 'about.html#what'), ('Our Approach', 'about.html#approach'), ('Meet Dr. Ann', 'meet.html')]),
     ('lead', 'Leadership &amp; Organisational Practice', 'leadership.html', [('Executive Coaching', 'leadership.html#compass'), ('Leadership Development', 'leadership.html#development'), ('Organisational Consulting', 'leadership.html#consulting'), ('RESET &amp; Peer Learning', 'leadership.html#circle'), ('Speaking', 'leadership.html#viewpoint')]),
     ('pp', 'ParentPoint', 'parentpoint.html', [('About ParentPoint', 'parentpoint.html#about'), ('Parent Coaching', 'parentpoint.html#pp-coaching'), ('Learning &amp; Resources', 'parentpoint.html#pp-articles'), ('For Parenting Organisations &amp; PTAs', 'parentpoint.html#pp-work')]),
     ('journal', 'The Journal', 'journal.html', None),
