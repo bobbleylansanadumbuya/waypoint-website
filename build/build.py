@@ -400,12 +400,12 @@ ppg = f'''<section class="hero pp" aria-labelledby="pp-title"><div class="w"><di
 <section class="sec bg-white" id="pp-articles" aria-labelledby="art-title"><div class="w">
 <div class="sec-head row rv"><div><p class="eyebrow">Learning &amp; resources</p><h2 class="h2" id="art-title">Articles and videos</h2><p class="lede">Ideas for the moments that shape parenting: communication, relationships and boundaries, technology, changing developmental needs and the parent&rsquo;s own growth.</p></div><a class="pill o" href="journal.html#library">Open the full library</a></div>
 <div class="lib rv">
-<article><div class="cover r"><em>Research brief</em><s>Sample</s>{RING}</div><div class="body"><h3>How Jamaican Parents Learn to Parent</h3><p>A research brief from Dr. Smith&rsquo;s doctoral study: where parents&rsquo; knowledge comes from, and what happens when inherited parenting no longer fits.</p><span class="go off">PDF to be added</span></div></article>
+<article><div class="cover r"><em>Article &middot; PDF</em>{RING}</div><div class="body"><h3>Parenting as Public Infrastructure</h3><p>Private work, public stakes. Drawing on her research with Jamaican parents, Dr. Smith argues that how we support parents shapes the society we become.</p><a class="go" href="parenting-as-public-infrastructure.pdf" target="_blank" rel="noopener">Download PDF (4 pages)</a></div></article>
 <article><div class="cover"><em>Article</em>{RING}</div><div class="body"><h3>Raising With Intention</h3><p>Why parents need coaching skills too. Parenting is not only a role; it is a practice.</p><a class="go" href="article-raising-with-intention.html">Read article</a></div></article>
-<article><div class="cover"><em>Guide</em><s>Sample</s>{RING}</div><div class="body"><h3>When Might Coaching Help?</h3><p>A reflection checklist for parents: eleven moments when space to think may help more than another tip.</p><span class="go off">PDF to be added</span></div></article>
+<article><div class="cover"><em>Guide &middot; PDF</em>{RING}</div><div class="body"><h3>When Might Coaching Help?</h3><p>A reflection checklist for parents: moments when space to think may help more than another parenting tip.</p><a class="go" href="when-might-coaching-help.pdf" target="_blank" rel="noopener">Download PDF (1 page)</a></div></article>
 <article><div class="cover v"><em>Video</em><s>Sample</s>{PLAY.replace('<svg ', '<svg class="playmark" ', 1)}{RING}</div><div class="body"><h3>Parenting Is Something We Learn</h3><p>A talk on how parents grow alongside their children, and why parenting is a practice.</p><span class="go off">Video to be added</span></div></article>
 </div>
-<p class="note">Items marked Sample are placeholders until the real videos and resources are added.</p>
+<p class="note">The item marked Sample is a placeholder until the video is added.</p>
 </div></section>
 
 <section class="sec" id="pp-work" aria-labelledby="work-title"><div class="w"><div class="split">
@@ -562,6 +562,19 @@ LINKS = [('href="./#contact"', 'href="contact.html"'), ('href="about.html#about-
          ('href="parentpoint.html#pp-book"', 'href="contact.html?topic=parent-coaching"'),
          ('href="about.html#about-why"', 'href="about.html#story"'), ('href="about.html#about-approach"', 'href="about.html#approach"'),
          ('href="about.html#about-what"', 'href="about.html#what"'), ('Founder &amp; Director of Practice', 'Founder and Principal')]
+JOURNAL_PDF = [
+ ('<span class="cover-type">Research brief</span>\n              <span class="cover-title">How Jamaican Parents Learn to Parent</span>', '<span class="cover-type">Article</span>\n              <span class="cover-title">Parenting as Public Infrastructure</span>'),
+ ('<p class="spot-label">Latest resource</p>', '<p class="spot-label">Latest writing</p>'),
+ ('<h2 id="spot-title" data-stop>How Jamaican Parents Learn to Parent</h2>', '<h2 id="spot-title" data-stop>Parenting as Public Infrastructure</h2>'),
+ ('<p class="spot-dek">A research brief from Dr. Smith&rsquo;s doctoral study</p>', '<p class="spot-dek">Private work, public stakes</p>'),
+ ('<span>Research brief &middot; PDF &middot; 12 pages</span><span class="sample-tag">Sample</span>', '<span>Article &middot; PDF &middot; 4 pages</span>'),
+ ('<p class="spot-text">Where parents&rsquo; knowledge comes from, how it changes, and what happens when inherited parenting no longer fits the child in front of them.</p>\n            <p class="spot-note">This is a sample resource to show the layout. It is not yet published.</p>', '<p class="spot-text">Drawing on her research into how Jamaican parents learn to parent, Dr. Smith argues that parenting works like the public infrastructure we do not see, and that how we support parents shapes the society we become.</p>'),
+ ('<details class="dl">\n                <summary class="btn btn-sm">Download</summary>\n                <ul class="dl-menu"><li><button type="button" data-sample-note="file">Full brief (PDF)</button></li><li><button type="button" data-sample-note="file">Two-page summary (PDF)</button></li></ul>\n              </details>', '<a class="btn btn-sm" href="parenting-as-public-infrastructure.pdf" target="_blank" rel="noopener">Download PDF</a>'),
+ ('<div class="lib-card is-sample" data-type="resource" data-topic="parenting" data-search="when might coaching help?', '<div class="lib-card" data-type="resource" data-topic="parenting" data-search="when might coaching help?'),
+ ('<span>Guide &middot; PDF &middot; 4 pages</span><span class="sample-tag">Sample</span></span>\n              <h3>When Might Coaching Help?', '<span>Guide &middot; PDF &middot; 1 page</span></span>\n              <h3>When Might Coaching Help?'),
+ ('<p>Eleven moments when space to think may help more than another parenting tip.</p>', '<p>Moments when space to think may help more than another parenting tip.</p>'),
+ ('<details class="dl">\n                <summary class="btn btn-sm">Download</summary>\n                <ul class="dl-menu"><li><button type="button" data-sample-note="file">Guide (PDF)</button></li></ul>\n              </details>', '<a class="btn btn-sm" href="when-might-coaching-help.pdf" target="_blank" rel="noopener">Download PDF</a>'),
+]
 REUSED = {'journal.html': 'journal', 'fieldguide.html': 'journal'}
 for f in sorted(os.listdir(SRC)):
     if f.startswith('article-'): REUSED[f] = 'journal'
@@ -576,11 +589,15 @@ for f, active in REUSED.items():
     h = re.sub(r"\(function \(\) \{\s*var toggle = document.getElementById\('menu-toggle'\);.*?\n\}\)\(\);", '', h, count=1, flags=re.S)
     h = h.replace('</body>', '<script src="site.js"></script>\n</body>', 1) if 'site.js' not in h else h
     for x, y in LINKS: h = h.replace(x, y)
+    if f == 'journal.html':
+        for x, y in JOURNAL_PDF:
+            assert h.count(x) == 1, x[:70]
+            h = h.replace(x, y)
     for bad in ('prefers-color-scheme', 'menu-toggle'):
         if bad in h: print('LEFT', f, bad, [h[m.start()-80:m.start()+60] for m in re.finditer(re.escape(bad), h)][:3])
     open(OUT + f, 'w', encoding='utf-8').write(h)
 
-for img in ['ann-marie-smith.webp', 'ann-marie-smith-white.webp', 'waypoint-ribbon.webp', 'waypoint-valley-1600.webp', 'waypoint-valley-900.webp', 'ann-speaking.webp', 'ann-preparing.webp', 'ann-facilitating.webp']:
+for img in ['ann-marie-smith.webp', 'ann-marie-smith-white.webp', 'waypoint-ribbon.webp', 'waypoint-valley-1600.webp', 'waypoint-valley-900.webp', 'ann-speaking.webp', 'ann-preparing.webp', 'ann-facilitating.webp', 'parenting-as-public-infrastructure.pdf', 'when-might-coaching-help.pdf']:
     shutil.copy(SRC + img, OUT + img)
 print('built', sorted(os.listdir(OUT)))
 
@@ -596,7 +613,7 @@ print('dist ready:', len(os.listdir(DIST)), 'files')
 
 # ---- worker.js: serves dist/ from inside the Worker (one upload, signed with the API token) ----
 TYPES = {'.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
-         '.webp': 'image/webp', '.txt': 'text/plain; charset=utf-8'}
+         '.webp': 'image/webp', '.pdf': 'application/pdf', '.txt': 'text/plain; charset=utf-8'}
 files = sorted(f for f in os.listdir(DIST) if os.path.splitext(f)[1] in TYPES)
 imports = '\n'.join(f'import f{i} from "./dist/{f}";' for i, f in enumerate(files))
 table = ',\n'.join(f'  "/{f}": [f{i}, "{TYPES[os.path.splitext(f)[1]]}"]' for i, f in enumerate(files))
