@@ -457,8 +457,8 @@ meet = f'''<section class="hero" aria-labelledby="meet-title"><div class="w"><di
 </div></div></section>
 
 <section class="sec bg-white" aria-labelledby="gal-title"><div class="w">
-<div class="sec-head rv"><p class="eyebrow">In practice</p><h2 class="h2" id="gal-title">Dr. Ann at work</h2><p class="lede">A small gallery that shows the range of her work.</p></div>
-<div class="grid3 rv">{photo_ph('Coaching: a one-to-one conversation (posed, or with a consenting client).', '4/5')}{photo_ph('Research and writing: at her desk, with books or the Journal.', '4/5')}{photo_ph('With parents: a ParentPoint workshop or community talk.', '4/5')}</div>
+<div class="sec-head rv"><p class="eyebrow">In practice</p><h2 class="h2" id="gal-title">Dr. Ann at work</h2><p class="lede">From preparing the room to leading the conversation: a glimpse of the range of her work.</p></div>
+<div class="grid3 rv"><figure class="gal"><div class="frame"><img src="ann-preparing.webp" width="800" height="1000" loading="lazy" alt="Dr. Ann Marie Smith arranging workbooks on a green table before a training session while participants gather." style="object-position:50% 50%"></div><figcaption><b>Preparing</b>Setting the room before a leadership programme</figcaption></figure><figure class="gal"><div class="frame"><img src="ann-facilitating.webp" width="1200" height="1027" loading="lazy" alt="Dr. Ann Marie Smith facilitating a leadership session beside a flip chart while two leaders listen." style="object-position:50% 50%"></div><figcaption><b>Facilitating</b>Guiding leaders through a working session</figcaption></figure><figure class="gal"><div class="frame"><img src="ann-speaking.webp" width="800" height="1000" loading="lazy" alt="Dr. Ann Marie Smith speaking beside a podium in front of a presentation screen." style="object-position:50% 50%"></div><figcaption><b>Speaking</b>Presenting to leaders and professional audiences</figcaption></figure></div>
 </div></section>
 
 <section class="sec" aria-labelledby="w-title"><div class="w">
