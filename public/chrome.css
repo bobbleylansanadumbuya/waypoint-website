@@ -100,3 +100,4 @@ body{background:var(--paper)}
 }
 .page-hero::before,.article-hero::before{background:var(--ink)!important}
 .article-hero::before{width:20%!important}
+.wp-cta{text-transform:uppercase;letter-spacing:.08em;font-size:14px}

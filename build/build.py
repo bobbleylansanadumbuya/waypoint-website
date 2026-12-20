@@ -40,10 +40,10 @@ NAV = [
     ('lead', 'Leadership &amp; Organisational Practice', 'leadership.html', [('Executive Coaching', 'leadership.html#compass'), ('Leadership Development', 'leadership.html#development'), ('Organisational Consulting', 'leadership.html#consulting'), ('RESET &amp; Peer Learning', 'leadership.html#circle'), ('Speaking', 'leadership.html#viewpoint')]),
     ('pp', 'ParentPoint', 'parentpoint.html', [('About ParentPoint', 'parentpoint.html#about'), ('Parent Coaching', 'parentpoint.html#pp-coaching'), ('Learning &amp; Resources', 'parentpoint.html#pp-articles'), ('For Parenting Organisations &amp; PTAs', 'parentpoint.html#pp-work')]),
     ('journal', 'The Journal', 'journal.html', None),
-    ('meet', 'Meet Dr. Ann', 'meet.html', None),
 ]
 
 def header(active):
+    if active == 'meet': active = 'about'   # Meet Dr. Ann now lives under About WAYPOINT
     items = []
     for key, label, href, sub in NAV:
         cur = ' aria-current="page"' if key == active else ''
@@ -54,7 +54,7 @@ def header(active):
         else:
             items.append(f'<li><a class="{cls}" href="{href}"{cur}>{label}</a></li>')
     cur = ' aria-current="page"' if active == 'contact' else ''
-    items.append(f'<li><a class="wp-cta" href="contact.html"{cur}>Contact</a></li>')
+    items.append(f'<li><a class="wp-cta" href="contact.html#book"{cur}>Book a call</a></li>')
     return f'''<a class="wp-skip" href="#main">Skip to content</a>
 <div class="wp-navwrap"><nav class="wp-nav" id="wp-nav" aria-label="Main">
 <a class="wp-brand" href="./" aria-label="WAYPOINT home">{RING}<span>WAYPOINT</span></a>
