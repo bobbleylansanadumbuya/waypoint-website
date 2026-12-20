@@ -53,8 +53,7 @@ def header(active):
             items.append(f'<li><a class="{cls}" href="{href}"{cur}>{label}{CHEV}</a><ul class="wp-sub{" pp" if key == "pp" else ""}">{subs}</ul></li>')
         else:
             items.append(f'<li><a class="{cls}" href="{href}"{cur}>{label}</a></li>')
-    cur = ' aria-current="page"' if active == 'contact' else ''
-    items.append(f'<li><a class="wp-cta" href="contact.html#book"{cur}>Book a call</a></li>')
+    items.append(f'<li><a class="wp-cta" href="https://cal.com/ann-marie-smith-rnjvr2" target="_blank" rel="noopener">Book a call<span class="sr-only"> (opens Cal.com in a new tab)</span></a></li>')
     return f'''<a class="wp-skip" href="#main">Skip to content</a>
 <div class="wp-navwrap"><nav class="wp-nav" id="wp-nav" aria-label="Main">
 <a class="wp-brand" href="./" aria-label="WAYPOINT home">{RING}<span>WAYPOINT</span></a>

@@ -101,3 +101,4 @@ body{background:var(--paper)}
 .page-hero::before,.article-hero::before{background:var(--ink)!important}
 .article-hero::before{width:20%!important}
 .wp-cta{text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
