@@ -421,3 +421,23 @@ p{margin:0 0 1em}
 .frame.photo32{aspect-ratio:3/2;border-radius:24px;overflow:hidden}
 .frame.photo32 img{object-position:70% 30%}
 .off-intro{align-items:center;margin-bottom:clamp(40px,5vw,64px)}
+
+/* Contact: Cal.com scheduling */
+.book{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.slot{display:flex;gap:24px;align-items:flex-start;padding:clamp(24px,3vw,36px);border-radius:24px;background:var(--paper);border:1px solid var(--line);text-decoration:none;color:inherit;transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease}
+.slot:hover{border-color:var(--ink);box-shadow:0 24px 50px -30px rgba(3,63,53,.45);transform:translateY(-2px)}
+.slot:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.slot .mins{flex:none;width:84px;height:84px;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--sage);color:var(--ink);font:500 13px/1 var(--ui);letter-spacing:.08em;text-transform:uppercase}
+.slot .mins b{display:block;font:400 34px/1 var(--serif);letter-spacing:0;text-transform:none;margin-bottom:2px}
+.slot.feat{background:var(--ink);border-color:var(--ink);color:#fff}
+.slot.feat .mins{background:var(--pp);color:var(--ink)}
+.slot.feat .kind{color:var(--brass)}
+.slot.feat h3{color:#fff}
+.slot.feat p{color:rgba(255,255,255,.78)}
+.slot.feat .go{color:#fff}
+.slot h3{font:400 26px/1.2 var(--serif);margin:6px 0 10px}
+.slot p{margin:0;color:var(--soft)}
+.slot .go{display:inline-block;margin-top:18px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:900px){.book{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.slot{flex-direction:column;gap:16px}.slot .mins{width:68px;height:68px}.slot .mins b{font-size:28px}}

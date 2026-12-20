@@ -474,8 +474,18 @@ TOPICS = [('', 'Choose one'), ('coaching', 'Executive or personal coaching (The 
 contact = f'''<section class="hero" aria-labelledby="c-title"><div class="w"><div>
 <p class="eyebrow">Contact</p>
 <h1 class="h1" id="c-title">Start a conversation</h1>
-<p class="lede">The next step doesn&rsquo;t have to be a big one. Tell us a little about what you&rsquo;re working through, and Dr. Ann will be in touch to find a time to talk.</p></div>
+<p class="lede">The next step doesn&rsquo;t have to be a big one. Book a time with Dr. Ann directly, or send a short note about what you&rsquo;re working through.</p>
+<div class="acts"><a class="pill" href="#book">Book a time</a><a class="tl" href="#form-title">Send a message</a></div></div>
 <div class="hero-media" style="width:min(100%,460px)"><div class="quote-card">{RING_THIN}<p class="q" style="font-size:26px">What happens next</p><ol class="steps" style="grid-template-columns:1fr;gap:10px;margin-top:18px;position:relative"><li style="padding:16px 18px;border:0;background:var(--sage2)"><h3 style="font-size:19px;margin:0">You send a short note</h3></li><li style="padding:16px 18px;border:0;background:var(--sage2)"><h3 style="font-size:19px;margin:0">We reply to arrange a first conversation</h3></li><li style="padding:16px 18px;border:0;background:var(--sage2)"><h3 style="font-size:19px;margin:0">Together we decide on the right next step</h3></li></ol></div></div>
+</div></section>
+
+<section class="sec bg-white" id="book" aria-labelledby="book-title"><div class="w">
+<div class="sec-head rv"><p class="eyebrow">Schedule</p><h2 class="h2" id="book-title">Book a time with Dr. Ann</h2><p class="lede">Choose the conversation that suits you and pick a time in Dr. Ann&rsquo;s calendar. You&rsquo;ll get a confirmation by email.</p></div>
+<div class="book rv">
+<a class="slot" href="https://cal.com/ann-marie-smith-rnjvr2/15min" target="_blank" rel="noopener"><span class="mins"><b>15</b>min</span><span class="slot-body"><span class="kind">Introductory call</span><h3>A quick hello</h3><p>A short call to introduce yourself, ask a question or check whether WAYPOINT or ParentPoint is the right fit.</p><span class="go">Choose a time<span class="sr-only"> for a 15-minute call (opens Cal.com in a new tab)</span></span></span></a>
+<a class="slot feat" href="https://cal.com/ann-marie-smith-rnjvr2/30min" target="_blank" rel="noopener"><span class="mins"><b>30</b>min</span><span class="slot-body"><span class="kind">Discovery conversation</span><h3>Talk it through</h3><p>Time to share what you&rsquo;re navigating, as a leader, an organisation or a parent, and explore what kind of support would help.</p><span class="go">Choose a time<span class="sr-only"> for a 30-minute conversation (opens Cal.com in a new tab)</span></span></span></a>
+</div>
+<p class="note">Booking opens Cal.com in a new tab. Prefer to write first? <a href="#form-title">Send a message</a> instead.</p>
 </div></section>
 
 <section class="sec" aria-labelledby="form-title"><div class="w"><div class="contact-grid">
